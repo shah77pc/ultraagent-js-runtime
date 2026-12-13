@@ -81,4 +81,4 @@ The included 32 offline tests passed at publication. They cover registration lea
 
 ## Runtime data and companion projects
 
-Agent directories, room messages, edit claims, and shell jobs are stored under the selected workspace's `.ultraagent` directory. The companion UltraAgent Dashboard can display this state in a local browser when installed alongside a compatible runtime. This repository contains the JavaScript runtime and offline tests; account credentials and workspace data stay in local configuration.
+Agent directories, room messages, edit claims, and shell jobs are stored under the selected workspace's `.ultraagent` directory. The companion UltraAgent Dashboard can display this state in a local browser when installed alongside a compatible runtime. Runtime modules and offline tests are versioned here; account credentials and workspace data stay in local configuration.
