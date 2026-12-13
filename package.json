@@ -1,0 +1,19 @@
+{
+  "name": "ultraagent-js-runtime",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Local JavaScript agent runtime with concurrent tools and experimental voice and music workflows.",
+  "type": "module",
+  "bin": {
+    "ultraagent": "./ultraagent.mjs"
+  },
+  "scripts": {
+    "test": "node --test live-registration.test.mjs operator-tui.test.mjs ultraagent-music.test.mjs ultraagent-operator-mailbox.test.mjs ultraagent-operator-plain-reply.test.mjs ultraagent-realtime.test.mjs ultraagent-shell-stream.test.mjs working-agents.test.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

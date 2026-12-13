@@ -1,0 +1,17 @@
+node_modules/
+.ultraagent/
+.env
+.env.*
+*.log
+*.wav
+*.mp3
+*.mp4
+*.webm
+*.png
+!assets/project-overview.png
+*.pdf
+*.sqlite*
+*.db
+coverage/
+dist/
+build/
