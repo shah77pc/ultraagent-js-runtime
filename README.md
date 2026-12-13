@@ -1,5 +1,7 @@
 # UltraAgent JavaScript Runtime
 
+[![JavaScript tests](https://github.com/shah77pc/ultraagent-js-runtime/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/shah77pc/ultraagent-js-runtime/actions/workflows/tests.yml)
+
 A local JavaScript agent runtime with a terminal interface, concurrent tool activity, Realtime text and voice, and experimental music workflows. It coordinates worker tasks and keeps live operator feedback in the terminal.
 
 ## Architecture
